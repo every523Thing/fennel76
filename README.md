@@ -1,7 +1,7 @@
 # Three.js from prompt photos
 
-For each prompt photo the competition witness supplies opening drafts that each take a different focus. The renders are
-checked against the photo and full rewrites follow an ordered part list until a single module is returned within the limits.
+For each prompt photo the competition witness supplies drafts whose renders are checked against the photo. Long thin
+objects keep the photo's angle, and full rewrites follow an ordered part list and a photo-matching checklist.
 
 Entry point: `main.py` -> `async generate(image, seed, witness) -> str | None`. The plan is in `miner404/versions.py`.
 
