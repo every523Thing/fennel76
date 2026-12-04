@@ -1,7 +1,7 @@
 # Three.js from prompt photos
 
 For each prompt photo the competition witness supplies one draft. Its renders are checked against the photo over
-seventeen gated rounds that rewrite, then patch small details, and a single module is returned within the limits.
+up to nineteen gated rounds that rewrite, then patch small details, and a single module is returned within the limits.
 
 Entry point: `main.py` -> `async generate(image, seed, witness) -> str | None`. The plan is in `miner404/versions.py`.
 
